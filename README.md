@@ -23,7 +23,9 @@ Address_Book/
 ├── Makefile            # Build and clean commands
 ├── .gitignore          # Generated files excluded from Git
 ├── .editorconfig       # Consistent editor settings
-├── LICENSE             # MIT License
+├── tests/
+│   ├── test_addressbook.c
+│   └── run_tests.sh
 └── README.md
 ```
 
@@ -88,7 +90,7 @@ The current implementation applies these basic checks:
 - Contacts are held in a fixed-size array, with a maximum capacity of 100 contacts.
 - The CSV format is intentionally simple. It does not support commas or quoted fields inside contact values.
 - Data is saved when the user exits through the menu; force-closing the program can lose changes made during that session.
-- Input handling and validation can be strengthened further, and the project would benefit from automated tests.
+- Input handling and validation can be strengthened further. Automated tests are provided for validation and CSV persistence.
 - The project is a learning-oriented console application, not a secure or production-grade contact manager. It stores contact details as plain text.
 
 ## Possible future improvements
@@ -104,12 +106,16 @@ The current implementation applies these basic checks:
 
 C structures, arrays, pointers, functions, header files, string handling, input validation, file I/O, CSV persistence and menu-driven program design.
 
-## Copyright
+## Automated tests
 
-Copyright (c) 2026 Tilak.
+Run the tests without entering any interactive menu input:
 
-All rights reserved.
+```bash
+./tests/run_tests.sh
+```
 
-This project is published for demonstration and portfolio purposes.
-No permission is granted to modify, redistribute, or commercially
-use this software without prior written permission from the author.
+The test runner compiles a separate test program and checks name, mobile-number and email validation, plus CSV save/load round-trip behaviour. It uses a temporary test database and removes it when the tests finish.
+
+## Portfolio note
+
+Published for portfolio demonstration and educational review. No separate software license is provided.
