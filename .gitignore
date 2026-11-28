@@ -1,0 +1,16 @@
+# Compiled binaries and object files
+addressbook
+addressbook.exe
+*.o
+
+# Debug/build output
+*.out
+*.log
+core
+core.*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
