@@ -104,6 +104,12 @@ The current implementation applies these basic checks:
 
 C structures, arrays, pointers, functions, header files, string handling, input validation, file I/O, CSV persistence and menu-driven program design.
 
-## License
+## Copyright
 
-This project is distributed under the MIT License. See [LICENSE](LICENSE) for details.
+Copyright (c) 2026 Tilak.
+
+All rights reserved.
+
+This project is published for demonstration and portfolio purposes.
+No permission is granted to modify, redistribute, or commercially
+use this software without prior written permission from the author.
